@@ -150,20 +150,20 @@ export default function About() {
           <h2 className="about__section-title">Conference Gallery</h2>
           <div className="about__gallery-grid">
             <div className="about__gallery-item">
-              <img src="/images/chi-hawaii-1.jpg" alt="CHI 2024, Hawaii, USA" />
-              <span className="about__gallery-caption">CHI 2024, Hawaii, USA</span>
+              <img src="/images/emnlp-budapest-1.jpg" alt="EMNLP 2026, Budapest, Hungary" />
+              <span className="about__gallery-caption">EMNLP 2026, Budapest, Hungary</span>
             </div>
             <div className="about__gallery-item">
-              <img src="/images/chi-hawaii-2.jpg" alt="CHI 2024, Hawaii, USA" />
-              <span className="about__gallery-caption">CHI 2024, Hawaii, USA</span>
+              <img src="/images/emnlp-budapest-2.jpg" alt="EMNLP 2026, Budapest, Hungary" />
+              <span className="about__gallery-caption">EMNLP 2026, Budapest, Hungary</span>
             </div>
             <div className="about__gallery-item">
-              <img src="/images/emnlp-miami-1.jpg" alt="EMNLP 2024, Miami, USA" />
-              <span className="about__gallery-caption">EMNLP 2024, Miami, USA</span>
+              <img src="/images/chi-barcelona-1.jpg" alt="CHI 2026, Barcelona, Spain" />
+              <span className="about__gallery-caption">CHI 2026, Barcelona, Spain</span>
             </div>
             <div className="about__gallery-item">
-              <img src="/images/emnlp-miami-2.jpg" alt="EMNLP 2024, Miami, USA" />
-              <span className="about__gallery-caption">EMNLP 2024, Miami, USA</span>
+              <img src="/images/chi-barcelona-2.jpg" alt="CHI 2026, Barcelona, Spain" />
+              <span className="about__gallery-caption">CHI 2026, Barcelona, Spain</span>
             </div>
             <div className="about__gallery-item">
               <img src="/images/aaai-singapore-1.jpg" alt="AAAI 2026, Singapore" />
@@ -178,20 +178,20 @@ export default function About() {
               <span className="about__gallery-caption">AAAI 2026, Singapore</span>
             </div>
             <div className="about__gallery-item">
-              <img src="/images/chi-barcelona-1.jpg" alt="CHI 2026, Barcelona, Spain" />
-              <span className="about__gallery-caption">CHI 2026, Barcelona, Spain</span>
+              <img src="/images/emnlp-miami-1.jpg" alt="EMNLP 2024, Miami, USA" />
+              <span className="about__gallery-caption">EMNLP 2024, Miami, USA</span>
             </div>
             <div className="about__gallery-item">
-              <img src="/images/chi-barcelona-2.jpg" alt="CHI 2026, Barcelona, Spain" />
-              <span className="about__gallery-caption">CHI 2026, Barcelona, Spain</span>
+              <img src="/images/emnlp-miami-2.jpg" alt="EMNLP 2024, Miami, USA" />
+              <span className="about__gallery-caption">EMNLP 2024, Miami, USA</span>
             </div>
             <div className="about__gallery-item">
-              <img src="/images/emnlp-budapest-1.jpg" alt="EMNLP 2026, Budapest, Hungary" />
-              <span className="about__gallery-caption">EMNLP 2026, Budapest, Hungary</span>
+              <img src="/images/chi-hawaii-1.jpg" alt="CHI 2024, Hawaii, USA" />
+              <span className="about__gallery-caption">CHI 2024, Hawaii, USA</span>
             </div>
             <div className="about__gallery-item">
-              <img src="/images/emnlp-budapest-2.jpg" alt="EMNLP 2026, Budapest, Hungary" />
-              <span className="about__gallery-caption">EMNLP 2026, Budapest, Hungary</span>
+              <img src="/images/chi-hawaii-2.jpg" alt="CHI 2024, Hawaii, USA" />
+              <span className="about__gallery-caption">CHI 2024, Hawaii, USA</span>
             </div>
           </div>
         </div>

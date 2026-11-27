@@ -26,10 +26,11 @@ export default function Publications() {
     return () => observer.disconnect();
   }, [activeCategory]);
 
+  const visible = publications.filter((pub) => !pub.hidden);
   const filtered =
     activeCategory === "All"
-      ? publications
-      : publications.filter((pub) => pub.type === activeCategory);
+      ? visible
+      : visible.filter((pub) => pub.type === activeCategory);
 
   const highlightName = (name) => {
     if (name.replace(/\*+$/, "") === "Haein Yeo") {

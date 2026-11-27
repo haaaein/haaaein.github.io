@@ -215,6 +215,7 @@ const publications = [
       "Using Deep Learning-Based Visual Hints to Mitigate Hallucinations in Large Language Model",
     authors: ["Taehyung Noh", "Haein Yeo", "Myungjin Kim", "Kyungsik Han"],
     venue: "The Proceedings of the Korea Software Congress (KSC)",
+    hidden: true, // KSC: kept in data, not shown on site
     month: "December",
     year: 2023,
     type: "Conference",
@@ -227,6 +228,7 @@ const publications = [
       "An Approach to Generating Content-based Recommendation Explanations through a Large Language Model",
     authors: ["Haein Yeo", "Taehyung Noh", "Kyungsik Han"],
     venue: "The Proceedings of the Korea Software Congress (KSC)",
+    hidden: true, // KSC: kept in data, not shown on site
     month: "December",
     year: 2023,
     type: "Conference",
@@ -239,6 +241,7 @@ const publications = [
       "A Study on the Personal Fashion Preference in Social Media using Meta-path based Heterogeneous Graph Modeling",
     authors: ["Eunji Kim", "Haein Yeo", "Kyungsik Han"],
     venue: "The Proceedings of the Korea Software Congress (KSC)",
+    hidden: true, // KSC: kept in data, not shown on site
     month: "December",
     year: 2023,
     type: "Conference",
