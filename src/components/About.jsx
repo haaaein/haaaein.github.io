@@ -34,23 +34,12 @@ export default function About() {
     <section className="about" ref={sectionRef}>
       <div className="about__hero">
         <div className="about__profile">
-          <div className="about__image-wrapper fade-in" style={{ "--delay": "0s" }}>
+          <div className="about__side fade-in" style={{ "--delay": "0s" }}>
             <img
               src={profile.profileImage}
               alt={profile.name}
               className="about__image"
             />
-          </div>
-          <div className="about__info fade-in" style={{ "--delay": "0.15s" }}>
-            <h1 className="about__name">{profile.name}</h1>
-            <p className="about__degree">{profile.degree}</p>
-            {profile.advisor && (
-              <p className="about__advisor">{profile.advisor}</p>
-            )}
-            <p className="about__affiliation">{profile.affiliation}</p>
-            <a href={`mailto:${profile.email}`} className="about__email">
-              {profile.email}
-            </a>
             <div className="about__social">
               {profile.links.googleScholar && (
                 <a href={profile.links.googleScholar} target="_blank" rel="noopener noreferrer" aria-label="Google Scholar">
@@ -75,26 +64,38 @@ export default function About() {
               )}
             </div>
           </div>
-        </div>
-
-        <div className="about__description fade-in" style={{ "--delay": "0.3s" }}>
-          <p>
-            Hello! I'm a Ph.D. candidate in the Department of Artificial Intelligence at Hanyang University.
-            I am advised by{" "}
-            <a href="https://scholar.google.com/citations?user=htyp0xsAAAAJ&hl=ko" target="_blank" rel="noopener noreferrer" className="about__link">
-              Prof. Kyungsik Han
-            </a>
-            {" "}as part of the{" "}
-            <a href="https://hcc.hanyang.ac.kr/" target="_blank" rel="noopener noreferrer" className="about__link">
-              Human-Centered Computing Lab
-            </a>.
-          </p>
-          {Array.isArray(profile.description)
-            ? profile.description.map((paragraph, i) => (
-                <p key={i}>{paragraph}</p>
-              ))
-            : <p>{profile.description}</p>
-          }
+          <div className="about__main">
+            <div className="about__info fade-in" style={{ "--delay": "0.15s" }}>
+              <h1 className="about__name">{profile.name}</h1>
+              <p className="about__degree">{profile.degree}</p>
+              {profile.advisor && (
+                <p className="about__advisor">{profile.advisor}</p>
+              )}
+              <p className="about__affiliation">{profile.affiliation}</p>
+              <a href={`mailto:${profile.email}`} className="about__email">
+                {profile.email}
+              </a>
+            </div>
+            <div className="about__description fade-in" style={{ "--delay": "0.3s" }}>
+              <p>
+                Hello! I'm a Ph.D. candidate in the Department of Artificial Intelligence at Hanyang University.
+                I am advised by{" "}
+                <a href="https://scholar.google.com/citations?user=htyp0xsAAAAJ&hl=ko" target="_blank" rel="noopener noreferrer" className="about__link">
+                  Prof. Kyungsik Han
+                </a>
+                {" "}as part of the{" "}
+                <a href="https://hcc.hanyang.ac.kr/" target="_blank" rel="noopener noreferrer" className="about__link">
+                  Human-Centered Computing Lab
+                </a>.
+              </p>
+              {Array.isArray(profile.description)
+                ? profile.description.map((paragraph, i) => (
+                    <p key={i}>{paragraph}</p>
+                  ))
+                : <p>{profile.description}</p>
+              }
+            </div>
+          </div>
         </div>
 
         <div className="about__research fade-in" style={{ "--delay": "0.45s" }}>
