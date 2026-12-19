@@ -19,8 +19,8 @@ const publications = [
     title:
       "\u201cThat\u2019s Not Quite What I Meant\u201d: User-Agent Alignment through Externalized Value-Grounded Interpretations in Conversational Shopping",
     authors: [
-      "Haein Yeo",
-      "Taehyung Noh",
+      "Haein Yeo*",
+      "Taehyung Noh*",
       "Beejin Son",
       "Sieun Kim",
       "JuYeon Lee",
