@@ -41,6 +41,13 @@ export default function About() {
               className="about__image"
             />
             <div className="about__social">
+              {profile.email && (
+                <a href={`mailto:${profile.email}`} aria-label={`Email ${profile.email}`} title={profile.email}>
+                  <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
+                    <path d="M2 5.5A1.5 1.5 0 0 1 3.5 4h17A1.5 1.5 0 0 1 22 5.5v13a1.5 1.5 0 0 1-1.5 1.5h-17A1.5 1.5 0 0 1 2 18.5v-13zm2.2.5 7.8 6.1L19.8 6H4.2zM20 7.9l-7.4 5.8a1 1 0 0 1-1.2 0L4 7.9V18h16V7.9z" />
+                  </svg>
+                </a>
+              )}
               {profile.links.googleScholar && (
                 <a href={profile.links.googleScholar} target="_blank" rel="noopener noreferrer" aria-label="Google Scholar">
                   <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
@@ -67,14 +74,6 @@ export default function About() {
           <div className="about__main">
             <div className="about__info fade-in" style={{ "--delay": "0.15s" }}>
               <h1 className="about__name">{profile.name}</h1>
-              <p className="about__degree">{profile.degree}</p>
-              {profile.advisor && (
-                <p className="about__advisor">{profile.advisor}</p>
-              )}
-              <p className="about__affiliation">{profile.affiliation}</p>
-              <a href={`mailto:${profile.email}`} className="about__email">
-                {profile.email}
-              </a>
             </div>
             <div className="about__description fade-in" style={{ "--delay": "0.3s" }}>
               <p>
