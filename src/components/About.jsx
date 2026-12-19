@@ -98,17 +98,6 @@ export default function About() {
           </div>
         </div>
 
-        <div className="about__research fade-in" style={{ "--delay": "0.45s" }}>
-          <h2 className="about__section-title">Research Interests</h2>
-          <div className="about__tags">
-            {profile.researchInterests.map((interest, i) => (
-              <span key={i} className="about__tag">
-                {interest}
-              </span>
-            ))}
-          </div>
-        </div>
-
         {selectedPublications.length > 0 && (
           <div className="about__selected fade-in" style={{ "--delay": "0.5s" }}>
             <h2 className="about__section-title">Selected Publications</h2>
