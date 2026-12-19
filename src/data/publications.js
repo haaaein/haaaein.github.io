@@ -112,6 +112,7 @@ const publications = [
       "LLM-Generated Content-Based Explanations for User Experience in Fashion Recommender Systems",
     authors: ["Haein Yeo", "Taehyung Noh", "Kyungsik Han"],
     venue: "Fashion and Textiles",
+    venueList: "Fashion and Textiles",
     venueNote: "SCI(E) Q1, JCR IF = 3.7",
     month: "March",
     year: 2026,
@@ -184,6 +185,7 @@ const publications = [
     ],
     venue:
       "Telecommunications Technology Association (TTA), Center for Trustworthy AI",
+    venueList: "TTA Report",
     venueNote:
       "Kor: ISBN 979-11-89545-81-9, Eng: ISBN 979-11-89545-82-6",
     month: "February",
@@ -220,6 +222,7 @@ const publications = [
       "A Study on the Personal Fashion Preference in Social Media using Meta-path based Heterogeneous Graph Modeling",
     authors: ["Eunji Kim", "Haein Yeo", "Kyungsik Han"],
     venue: "KTCP (KIISE Transactions on Computing Practices), 31 (1)",
+    venueList: "KTCP",
     venueNote: "Invited paper from KSC 2023",
     month: "January",
     year: 2025,
