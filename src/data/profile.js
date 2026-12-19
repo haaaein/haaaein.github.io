@@ -7,7 +7,7 @@ const profile = {
   advisor: "Advisor: Kyungsik Han",
   email: "haeinyeo@hanyang.ac.kr",
   description: [
-    "My research lies at the intersection of Natural Language Processing (NLP) and Human-Computer Interaction (HCI). I am interested in responsible human-AI interaction, particularly in protecting people's cognitive autonomy, and I approach this work through theoretical lenses from the social and behavioral sciences.",
+    "My research lies at the intersection of Natural Language Processing (NLP) and Human-Computer Interaction (HCI). I am interested in responsible human-AI interaction, and I approach this work through theoretical lenses from the social and behavioral sciences.",
     "My work follows three directions: (1) examining the risks that arise in interactions between people and large language models (LLMs), and their effects on individuals and society; (2) evaluating and improving how AI systems understand and align with users' values; and (3) developing agent-based simulations that reflect how people think and behave, to study human-AI interaction at a scale that is difficult to reach with user studies alone.",
   ],
   researchInterests: [
