@@ -22,7 +22,7 @@ const profile = {
   },
   profileImage: "/images/profile-2026.jpg",
   // Shown on the home page, in this order (publication ids)
-  selectedPublications: [14, 15, 1, 13, 12, 2],
+  selectedPublications: [14, 15, 1, 13],
 };
 
 export default profile;
