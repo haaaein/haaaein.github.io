@@ -20,7 +20,7 @@ const profile = {
     linkedin: "https://www.linkedin.com/in/haein-yeo-7b875a255/",
     cv: "/cv.pdf",
   },
-  profileImage: "/images/profile.jpg",
+  profileImage: "/images/profile-2026.jpg",
   // Shown on the home page, in this order (publication ids)
   selectedPublications: [14, 15, 1, 13, 12, 2],
 };
