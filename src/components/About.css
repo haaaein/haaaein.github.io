@@ -178,6 +178,10 @@
   text-decoration: underline;
 }
 
+span.about__selected-title:hover {
+  text-decoration: none;
+}
+
 .about__selected-authors {
   font-family: "Inter", sans-serif;
   font-size: 14px;

@@ -1,5 +1,46 @@
 const publications = [
   {
+    id: 14,
+    title:
+      "Shaping Deliberation, Owning the Decision: Examining Manipulation Risks in Multi-Turn Personal Guidance with LLMs",
+    authors: ["Haein Yeo", "Junghyun Kim", "Kyungsik Han"],
+    venue:
+      "ACM International Conference on Human Factors in Computing Systems (CHI)",
+    venueNote: "To appear",
+    venueShort: "CHI 2027",
+    month: "May",
+    year: 2027,
+    type: "Conference",
+    award: null,
+    links: {},
+  },
+  {
+    id: 15,
+    title:
+      "\u201cThat\u2019s Not Quite What I Meant\u201d: User-Agent Alignment through Externalized Value-Grounded Interpretations in Conversational Shopping",
+    authors: [
+      "Haein Yeo",
+      "Taehyung Noh",
+      "Beejin Son",
+      "Sieun Kim",
+      "JuYeon Lee",
+      "Jiwon Chung",
+      "Taehyun Ha",
+      "Hwaran Lee",
+      "Hwajung Hong",
+      "Kyungsik Han",
+    ],
+    venue:
+      "ACM International Conference on Human Factors in Computing Systems (CHI)",
+    venueNote: "To appear",
+    venueShort: "CHI 2027",
+    month: "May",
+    year: 2027,
+    type: "Conference",
+    award: null,
+    links: {},
+  },
+  {
     id: 12,
     title:
       "From Preferences to Values: Evaluating Latent User Understanding and Transfer in LLMs",

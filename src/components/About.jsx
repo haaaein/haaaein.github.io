@@ -118,14 +118,18 @@ export default function About() {
                   {pub.venueShort && (
                     <span className="pub__badge">{pub.venueShort}</span>
                   )}
-                  <a
-                    href={pub.links.pdf || pub.links.doi}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="about__selected-title"
-                  >
-                    {pub.title}
-                  </a>
+                  {pub.links.pdf || pub.links.doi ? (
+                    <a
+                      href={pub.links.pdf || pub.links.doi}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="about__selected-title"
+                    >
+                      {pub.title}
+                    </a>
+                  ) : (
+                    <span className="about__selected-title">{pub.title}</span>
+                  )}
                   <p className="about__selected-authors">
                     {pub.authors.map((author, i) => (
                       <span key={i}>
