@@ -41,6 +41,22 @@ const publications = [
     links: {},
   },
   {
+    id: 16,
+    title:
+      "HILIPS: A Human-in-the-Loop Image Labeling Pipeline for Visual-Semantic Ambiguity",
+    authors: ["Taehyung Noh", "Beejin Son", "Junghyun Kim", "Haein Yeo", "Kyungsik Han"],
+    venue: "Elsevier SoftwareX, 36, 103173",
+    venueList: "Elsevier SoftwareX",
+    venueNote: "SCI(E) Q3, JCR IF = 1.9",
+    month: "December",
+    year: 2026,
+    type: "Journal",
+    award: null,
+    links: {
+      doi: "https://doi.org/10.1016/j.softx.2026.103173",
+    },
+  },
+  {
     id: 12,
     title:
       "From Preferences to Values: Evaluating Latent User Understanding and Transfer in LLMs",
