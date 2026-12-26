@@ -1,10 +1,10 @@
 .about {
   display: flex;
   flex-direction: column;
-  gap: 80px;
-  max-width: 1040px;
+  gap: 56px;
+  max-width: 1280px;
   margin: 0 auto;
-  padding: 88px 40px 80px;
+  padding: 56px 40px 56px;
 }
 
 .about__top {
@@ -39,10 +39,9 @@
 .about__main {
   flex: 1;
   min-width: 0;
-  max-width: 704px;
   display: flex;
   flex-direction: column;
-  gap: 64px;
+  gap: 44px;
 }
 
 .about__intro {
@@ -67,7 +66,7 @@
 }
 
 .about__heading {
-  margin: 0 0 20px;
+  margin: 0 0 14px;
   font-size: 16px;
   font-weight: 500;
   line-height: 23px;
@@ -144,8 +143,8 @@
 
 @media screen and (max-width: 767px) {
   .about {
-    gap: 56px;
-    padding: 32px 20px 56px;
+    gap: 48px;
+    padding: 32px 20px 48px;
   }
 
   .about__top {

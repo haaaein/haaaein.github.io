@@ -1,10 +1,10 @@
 .publications {
   display: flex;
   flex-direction: column;
-  gap: 80px;
-  max-width: 1040px;
+  gap: 56px;
+  max-width: 1280px;
   margin: 0 auto;
-  padding: 88px 40px 80px;
+  padding: 56px 40px 56px;
 }
 
 .publications__row {
@@ -40,16 +40,15 @@
 .publications__list {
   flex: 1;
   min-width: 0;
-  max-width: 704px;
   display: flex;
   flex-direction: column;
-  gap: 36px;
+  gap: 28px;
 }
 
 @media screen and (max-width: 767px) {
   .publications {
-    gap: 56px;
-    padding: 32px 20px 56px;
+    gap: 48px;
+    padding: 32px 20px 48px;
   }
 
   .publications__row {
