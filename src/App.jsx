@@ -10,9 +10,10 @@ import Footer from "./components/Footer";
 export default function App() {
   const { pathname } = useLocation();
 
-  // Start each page at the top instead of keeping the previous scroll position.
+  // Start each page at the top, with its own tab title (same titles as vite.config.js).
   useLayoutEffect(() => {
     window.scrollTo(0, 0);
+    document.title = pathname.startsWith("/publications") ? "Publications | Haein Yeo" : "Haein Yeo";
   }, [pathname]);
 
   return (
