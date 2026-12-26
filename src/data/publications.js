@@ -234,6 +234,7 @@ const publications = [
   },
   {
     id: 6,
+    hidden: true, // domestic journal, not listed on the site
     title:
       "A Study on the Personal Fashion Preference in Social Media using Meta-path based Heterogeneous Graph Modeling",
     authors: ["Eunji Kim", "Haein Yeo", "Kyungsik Han"],
