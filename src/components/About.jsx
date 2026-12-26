@@ -9,6 +9,9 @@ const selectedPublications = profile.selectedPublications
   .map((id) => publications.find((pub) => pub.id === id))
   .filter(Boolean);
 
+// The first paragraph continues the greeting; the rest stand on their own.
+const [research, ...directions] = profile.description;
+
 const contacts = [
   ["Email", `mailto:${profile.email}`],
   ["Google Scholar", profile.links.googleScholar],
@@ -129,9 +132,10 @@ export default function About() {
                 Prof. Kyungsik Han
               </External>{" "}
               as part of the{" "}
-              <External href="https://hcc.hanyang.ac.kr/">Human-Centered Computing Lab</External>.
+              <External href="https://hcc.hanyang.ac.kr/">Human-Centered Computing Lab</External>.{" "}
+              {research}
             </p>
-            {profile.description.map((paragraph) => (
+            {directions.map((paragraph) => (
               <p key={paragraph}>{paragraph}</p>
             ))}
           </section>
