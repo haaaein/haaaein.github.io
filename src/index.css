@@ -6,22 +6,16 @@
 
 body {
   margin: 0;
-  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
-    Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue",
-    sans-serif;
+  font-family: "Instrument Sans", "Helvetica Neue", Arial, sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   background-color: #fff;
-  color: #1a1a1a;
+  color: #111;
 }
 
 ::selection {
-  background-color: #0057ff;
+  background-color: #111;
   color: #fff;
-}
-
-html {
-  scroll-behavior: smooth;
 }
 
 .app {
@@ -41,6 +35,19 @@ a {
 img {
   max-width: 100%;
   display: block;
+}
+
+/* Underlined text link, shared by all pages */
+.link {
+  color: #111;
+  text-decoration: underline;
+  text-decoration-color: #bdbdbd;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+.link:hover {
+  text-decoration-color: #111;
 }
 
 /* Shared fade-in animation */

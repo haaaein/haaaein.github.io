@@ -94,7 +94,7 @@ const publications = [
   {
     id: 1,
     title:
-      '"Can LLMs Persuade Humans with Deception?": From a Deceptive Strategy Taxonomy to a Large-Scale Empirical Study',
+      '“Can LLMs Persuade Humans with Deception?”: From a Deceptive Strategy Taxonomy to a Large-Scale Empirical Study',
     authors: [
       "Haein Yeo",
       "Seungwan Jin",

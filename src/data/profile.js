@@ -24,7 +24,36 @@ const profile = {
   },
   profileImage: "/images/profile-2026.jpg",
   // Shown on the home page, in this order (publication ids)
-  selectedPublications: [14, 15, 1, 13],
+  selectedPublications: [14, 15, 13, 1],
+  // Newest first. Text in `link` is linked to `url` wherever it appears in `text`.
+  news: [
+    { date: "2026.12", text: "Two of my papers have been accepted to CHI 2027!" },
+    { date: "2026.10", text: "I attended EMNLP 2026 in Budapest, Hungary." },
+    {
+      date: "2026.09",
+      text: "I have been selected for the NRF Korea Ph.D. Fellowship (2026–2028)!",
+    },
+    {
+      date: "2026.08",
+      text: "Our paper TIGRIS has been accepted to Findings of EMNLP 2026.",
+      link: "TIGRIS",
+      url: "/papers/2026_EMNLP_TIGRIS.pdf",
+    },
+    {
+      date: "2026.04",
+      text: "I presented our work at CHI 2026 in Barcelona, Spain.",
+      link: "our work",
+      url: "https://dl.acm.org/doi/10.1145/3772318.3791188",
+    },
+  ],
+  // One photo per conference, newest first
+  conferences: [
+    { name: "EMNLP 2026", place: "Budapest", image: "/images/emnlp-budapest-2.jpg" },
+    { name: "CHI 2026", place: "Barcelona", image: "/images/chi-barcelona-2.jpg" },
+    { name: "AAAI 2026", place: "Singapore", image: "/images/aaai-singapore-3.jpg" },
+    { name: "EMNLP 2024", place: "Miami", image: "/images/emnlp-miami-2.jpg" },
+    { name: "CHI 2024", place: "Hawaii", image: "/images/chi-hawaii-1.jpg" },
+  ],
 };
 
 export default profile;

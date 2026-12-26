@@ -1,244 +1,67 @@
-/* Publications page: layout and values follow hyunseunglim.com/publications */
-
 .publications {
   display: flex;
   flex-direction: column;
-  max-width: 824px;
-  width: 100%;
-  box-sizing: border-box;
-  margin: 16px auto 0;
-  padding: 0 20px 80px;
-  font-family: "Inter", sans-serif;
-  color: #000;
+  gap: 80px;
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 88px 40px 80px;
 }
 
-.publications__sr-title {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  margin: -1px;
-  padding: 0;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
-}
-
-/* Segmented control */
-.publications .selection {
+.publications__row {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 10px;
-  margin: 0 0 10px;
-  max-width: 100%;
+  gap: 72px;
 }
 
-.publications .segmented-control {
-  position: relative;
-  display: flex;
-  align-items: center;
-  height: 42px;
-  box-sizing: border-box;
-  margin: 10px 0;
-  padding: 2px;
-  background-color: #f0f0f0;
-  border: 1px solid #eee;
-  border-radius: 8px;
-  overflow: hidden;
+.publications__header {
+  align-items: baseline;
 }
 
-.publications .slider {
-  position: absolute;
-  top: 2px;
-  height: calc(100% - 4px);
-  background-color: #fff;
-  border-radius: 6px;
-  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
-  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  z-index: 1;
+/* Left column: same width as the photo on the home page */
+.publications__label {
+  flex: 0 0 184px;
+  font-size: 16px;
+  line-height: 23px;
 }
 
-.publications .segmented-button {
-  position: relative;
-  z-index: 2;
-  display: flex;
-  flex: 1 1 0%;
-  align-items: center;
-  justify-content: center;
-  min-width: 100px;
-  height: 36px;
-  box-sizing: border-box;
-  padding: 8px 12px;
-  background: transparent;
-  border: none;
-  border-radius: 6px;
-  font-family: inherit;
-  font-size: 0.85rem;
+.publications__year {
+  margin: 0;
   font-weight: 500;
-  color: #666;
-  white-space: nowrap;
-  cursor: pointer;
-  transition: color 0.2s ease;
+  color: #6b6b6b;
 }
 
-.publications .segmented-button:hover {
-  color: #333;
+.publications__title {
+  margin: 0;
+  font-size: 24px;
+  font-weight: 500;
+  line-height: 30px;
+  letter-spacing: -0.01em;
 }
 
-.publications .segmented-button.active {
-  color: #000;
-  font-weight: 600;
-}
-
-.publications .segmented-button:focus {
-  outline: none;
-}
-
-/* List */
-.publications .publicationlist {
+.publications__list {
+  flex: 1;
+  min-width: 0;
+  max-width: 704px;
   display: flex;
   flex-direction: column;
+  gap: 36px;
 }
 
-.publications .year {
-  margin: 30px 0 15px;
-  padding-bottom: 8px;
-  border-bottom: 2px solid #eee;
-  font-size: 1.5rem;
-  font-weight: 700;
-  text-align: left;
-}
-
-.publications .publication {
-  display: flex;
-  flex-direction: column;
-  align-items: flex-start;
-  margin-bottom: 30px;
-}
-
-.publications .publication .title {
-  width: 100%;
-  margin-bottom: 6px;
-  font-size: 1rem;
-  font-weight: 700;
-  line-height: 1.3;
-}
-
-.publications .publication .authors {
-  margin-bottom: 8px;
-  font-size: 14px;
-  font-style: italic;
-}
-
-.publications .publication .highlight_author {
-  font-weight: 700;
-}
-
-.publications .venue-links {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.15rem;
-  font-size: 13px;
-  line-height: 1.4;
-}
-
-.publications .venue-text {
-  margin-right: 0.1rem;
-  font-weight: 700;
-  color: #000;
-}
-
-.publications .venue-note {
-  margin: 0 0.2rem 0 0.1rem;
-  font-style: italic;
-  color: gray;
-}
-
-.publications .award {
-  margin: 0 0.2rem 0 0.1rem;
-  padding: 0.2rem 0.6rem 0.15rem;
-  border-radius: 999px;
-  background: #fff383;
-  font-size: 11px;
-  font-weight: 600;
-  line-height: 1.2;
-  color: #000;
-}
-
-.publications .separator {
-  margin: 0 0.15rem;
-  color: gray;
-}
-
-.publications .venue-link {
-  font-weight: 400;
-  color: gray;
-  text-decoration: none;
-  transition: color 0.2s ease;
-}
-
-.publications .venue-link--primary {
-  margin-left: 0.2rem;
-}
-
-.publications .venue-link:hover {
-  color: #a9a9a9;
-}
-
-/* Shared with Selected Publications on the About page */
-.pub__badge {
-  align-self: flex-start;
-  font-family: "Inter", sans-serif;
-  font-weight: 700;
-  font-size: 13px;
-  color: #0057ff;
-  background-color: rgba(0, 87, 255, 0.08);
-  padding: 3px 8px;
-  border-radius: 4px;
-}
-
-.pub__author--highlight {
-  font-weight: 600;
-  text-decoration: underline;
-  text-decoration-color: #2a2a2a;
-}
-
-@media screen and (max-width: 768px) {
-  .publications .segmented-control {
-    width: fit-content;
-    max-width: 100%;
-    height: 40px;
-    overflow-x: auto;
-    scrollbar-width: none;
+@media screen and (max-width: 767px) {
+  .publications {
+    gap: 56px;
+    padding: 32px 20px 56px;
   }
 
-  .publications .segmented-control::-webkit-scrollbar {
-    display: none;
+  .publications__row {
+    flex-direction: column;
+    gap: 20px;
   }
 
-  .publications .segmented-button {
-    flex-shrink: 0;
-    min-width: 75px;
-    height: 32px;
-    padding: 8px 6px;
-    font-size: 0.7rem;
+  .publications__header {
+    gap: 8px;
   }
 
-  .publications .publication .title {
-    font-size: 0.95rem;
-  }
-
-  .publications .venue-links {
-    display: block;
-  }
-
-  .publications .venue-link-wrap {
-    display: none;
-  }
-
-  .publications .venue-link-wrap--primary {
-    display: inline;
+  .publications__label {
+    flex: none;
   }
 }
