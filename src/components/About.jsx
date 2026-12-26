@@ -1,3 +1,4 @@
+import { useRef } from "react";
 import { Link } from "react-router-dom";
 import profile from "../data/profile";
 import publications from "../data/publications";
@@ -33,6 +34,63 @@ function NewsText({ text, link, url }) {
       <External href={url}>{link}</External>
       {after}
     </>
+  );
+}
+
+function Conferences({ photos }) {
+  const strip = useRef(null);
+
+  const scroll = (direction) => {
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    strip.current.scrollBy({
+      left: direction * strip.current.clientWidth * 0.8,
+      behavior: reduceMotion ? "auto" : "smooth",
+    });
+  };
+
+  return (
+    <section>
+      <div className="about__photos-header">
+        <h2 className="about__heading">Conferences</h2>
+        <div className="about__arrows">
+          <button type="button" aria-label="Previous photos" onClick={() => scroll(-1)}>
+            <Arrow path="M12 4l-6 6 6 6" />
+          </button>
+          <button type="button" aria-label="Next photos" onClick={() => scroll(1)}>
+            <Arrow path="M8 4l6 6-6 6" />
+          </button>
+        </div>
+      </div>
+      <div className="about__photos" ref={strip} tabIndex={0} role="group" aria-label="Conference photos">
+        {photos.map(({ name, place, image, width, height }) => (
+          <figure key={image}>
+            <img src={image} alt={`${name}, ${place}`} width={width} height={height} />
+            <figcaption>
+              {name}
+              <span>{place}</span>
+            </figcaption>
+          </figure>
+        ))}
+      </div>
+    </section>
+  );
+}
+
+function Arrow({ path }) {
+  return (
+    <svg
+      width="20"
+      height="20"
+      viewBox="0 0 20 20"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.5"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      aria-hidden="true"
+    >
+      <path d={path} />
+    </svg>
   );
 }
 
@@ -106,20 +164,7 @@ export default function About() {
         </div>
       </div>
 
-      <section>
-        <h2 className="about__heading">Conferences</h2>
-        <div className="about__photos">
-          {profile.conferences.map(({ name, place, image }) => (
-            <figure key={image}>
-              <img src={image} alt={`${name}, ${place}`} loading="lazy" />
-              <figcaption>
-                {name}
-                <span>{place}</span>
-              </figcaption>
-            </figure>
-          ))}
-        </div>
-      </section>
+      <Conferences photos={profile.conferences} />
     </div>
   );
 }

@@ -28,7 +28,12 @@ const profile = {
   // Newest first. Text in `link` is linked to `url` wherever it appears in `text`.
   news: [
     { date: "2026.12", text: "Two of my papers have been accepted to CHI 2027!" },
-    { date: "2026.10", text: "I attended EMNLP 2026 in Budapest, Hungary." },
+    {
+      date: "2026.10",
+      text: "I presented our work at EMNLP 2026 in Budapest, Hungary.",
+      link: "our work",
+      url: "/papers/2026_EMNLP_TIGRIS.pdf",
+    },
     {
       date: "2026.09",
       text: "I have been selected for the NRF Korea Ph.D. Fellowship (2026–2028)!",
@@ -46,13 +51,19 @@ const profile = {
       url: "https://dl.acm.org/doi/10.1145/3772318.3791188",
     },
   ],
-  // One photo per conference, newest first
+  // Newest first. width and height are the image file's own size in pixels.
   conferences: [
-    { name: "EMNLP 2026", place: "Budapest", image: "/images/emnlp-budapest-2.jpg" },
-    { name: "CHI 2026", place: "Barcelona", image: "/images/chi-barcelona-2.jpg" },
-    { name: "AAAI 2026", place: "Singapore", image: "/images/aaai-singapore-3.jpg" },
-    { name: "EMNLP 2024", place: "Miami", image: "/images/emnlp-miami-2.jpg" },
-    { name: "CHI 2024", place: "Hawaii", image: "/images/chi-hawaii-1.jpg" },
+    { name: "EMNLP 2026", place: "Budapest", image: "/images/emnlp-budapest-2.jpg", width: 1200, height: 821 },
+    { name: "EMNLP 2026", place: "Budapest", image: "/images/emnlp-budapest-1.jpg", width: 900, height: 1200 },
+    { name: "CHI 2026", place: "Barcelona", image: "/images/chi-barcelona-2.jpg", width: 1200, height: 900 },
+    { name: "CHI 2026", place: "Barcelona", image: "/images/chi-barcelona-1.jpg", width: 1200, height: 821 },
+    { name: "AAAI 2026", place: "Singapore", image: "/images/aaai-singapore-3.jpg", width: 1200, height: 800 },
+    { name: "AAAI 2026", place: "Singapore", image: "/images/aaai-singapore-1.jpg", width: 1200, height: 800 },
+    { name: "AAAI 2026", place: "Singapore", image: "/images/aaai-singapore-2.jpg", width: 1200, height: 800 },
+    { name: "EMNLP 2024", place: "Miami", image: "/images/emnlp-miami-2.jpg", width: 1200, height: 672 },
+    { name: "EMNLP 2024", place: "Miami", image: "/images/emnlp-miami-1.jpg", width: 1200, height: 672 },
+    { name: "CHI 2024", place: "Hawaii", image: "/images/chi-hawaii-1.jpg", width: 1200, height: 900 },
+    { name: "CHI 2024", place: "Hawaii", image: "/images/chi-hawaii-2.jpg", width: 1200, height: 900 },
   ],
 };
 
